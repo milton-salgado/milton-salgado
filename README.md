@@ -16,7 +16,8 @@
 * 🖱️ Fui bolsista de iniciação científica e extensionista em tecnologia de informação no **Pontão de Cultura Digital, na Escola de Comunicação**, por 1 ano e 8 meses.
 * 🌡️ Trabalhei como bolsista de iniciação científica no desenvolvimento uma interface de software para uma plataforma de simulação no **LASME - Laboratório de Simulação e Métodos em Engenharia**.
 * 🧠 Estou trabalhando como bolsista de iniciação científica em pesquisa em dados, IA e LLM's no **LAMDEC - Laboratório de Métodos de Suporte à Tomada de Decisão**.
-* 📲 Estou trabalhando como freelancer em desenvolvimento web de dois sistemas (desktop e mobile) da **SEALS Solutions**.
+* 🚢 Estou trabalhando como desenvolvedor full-stack em aplicações da **SEALS Solutions**.
+* ⛽Estou trabalhando como engenheiro de software em sistemas integrados da **v(dev) - Visagio**.
 * 💻 Hoje, trabalho com as seguintes tecnologias: **JavaScript, React JavaScript, TypeScript, React TypeScript, Next JS, React Native, C#, .NET, Java, SpringBoot, Python, Flask,**.
 * 📚 Também estou aprendendo e aperfeiçoando meus conhecimentos nas seguintes tecnologias: **SASS, Bootstrap, Tailwind CSS, Java, React TypeScript**.
 * 🛠️ Estou utilizando as seguintes tecnologias para auxiliar no meu aprendizado: **Visual Studio Code, IntelliJ IDEA, Git, Github, Gitlens, Canva, Figma, Codex e Claude Code**.
