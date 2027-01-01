@@ -7,7 +7,7 @@
 ## 📋 Sobre mim
 
 * 👨🏻‍💻 Sou técnico em **Desenvolvimento de Sistemas** formado no **Colégio Pedro II**
-* 🎓 Cursei **Sistemas de Informação** na **Universidade Federal do Estado do Rio de Janeiro (1/8)** e atualmente estou cursando **Ciência da Computação** na **Universidade Federal do Rio de Janeiro (7/10)**
+* 🎓 Cursei **Sistemas de Informação** na **Universidade Federal do Estado do Rio de Janeiro (1/8)** e atualmente estou cursando **Ciência da Computação** na **Universidade Federal do Rio de Janeiro (8/10)**
 * 🌐 Fui aluno de **front-end** e de **back-end** no **Vai na Web**, cursos que me ajudaram a evoluir e aprimorar todas as minhas habilidades nas tecnologias conhecidas.
 * 🌐 Fui aluno do curso de **desenvolvimento full-stack** no **Vai na Web**, onde consolidei tudo que aprendi nos outros cursos e apliquei em projetos práticos.
 * ✏️ Fui monitor da disciplina de **Programação de Computadores 1**, no período de **2024.1**
